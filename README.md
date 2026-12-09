@@ -15,8 +15,6 @@ Run the production build with:
 npm run build
 ```
 
-The site is deployed to GitHub Pages from the `main` branch after each push.
-
 ## Application routes
 
 - `/` — Sign in
