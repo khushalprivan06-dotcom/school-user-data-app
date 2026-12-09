@@ -73,5 +73,187 @@
       "Mathematics",
       "English"
     ]
+  },
+  {
+    "id": "student-005",
+    "studentId": "SR-2026-005",
+    "name": "Nitesh Patil",
+    "email": "nitesh.patil@gmail.com",
+    "passwordHash": "$2b$10$h5WEajFjb2GJ4dqTU4WZveIRsgvxQchuskQJuUD749OUAorhs9ygy",
+    "role": "student",
+    "userType": "Student",
+    "standard": "10th",
+    "language": "Hindi",
+    "address": "Dhule, Maharashtra",
+    "subjects": [
+      "Mathematics",
+      "English",
+      "Science"
+    ]
+  },
+  {
+    "id": "student-006",
+    "studentId": "SR-2026-006",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@gmail.com",
+    "passwordHash": "$2b$10$GeQN6iJvh5GaBARF53xpN.N1ns4fbizcgdHVj5JxcSj8mwQ2Aa7mG",
+    "role": "student",
+    "userType": "Student",
+    "standard": "6th",
+    "language": "Hindi",
+    "address": "Jaipur, Rajasthan",
+    "subjects": [
+      "Mathematics",
+      "English",
+      "Science"
+    ]
+  },
+  {
+    "id": "student-007",
+    "studentId": "SR-2026-007",
+    "name": "Priya Deshmukh",
+    "email": "priya.deshmukh@gmail.com",
+    "passwordHash": "$2b$10$pHVYLH1rhFl5HkZnQ3k/a.pi2UEi8EC3stRirDV5ZpTUzDSjC0kty",
+    "role": "student",
+    "userType": "Student",
+    "standard": "7th",
+    "language": "Marathi",
+    "address": "Pune, Maharashtra",
+    "subjects": [
+      "Mathematics",
+      "English"
+    ]
+  },
+  {
+    "id": "student-008",
+    "studentId": "SR-2026-008",
+    "name": "Aditya Kulkarni",
+    "email": "aditya.kulkarni@gmail.com",
+    "passwordHash": "$2b$10$0AyNj7Z1kjAraZn2Ue6oYOpi94cOXqJQSzKwFwMRcOT89FG6Q51Ha",
+    "role": "student",
+    "userType": "Student",
+    "standard": "8th",
+    "language": "Kannada",
+    "address": "Bengaluru, Karnataka",
+    "subjects": [
+      "Mathematics",
+      "English",
+      "Science"
+    ]
+  },
+  {
+    "id": "student-009",
+    "studentId": "SR-2026-009",
+    "name": "Ananya Joshi",
+    "email": "ananya.joshi@gmail.com",
+    "passwordHash": "$2b$10$q2mL2JLZfBD3cIFuwD.OqOLClRHFGAuaBZMbHMr/NIWMlA69mjHL2",
+    "role": "student",
+    "userType": "Student",
+    "standard": "9th",
+    "language": "Hindi",
+    "address": "Indore, Madhya Pradesh",
+    "subjects": [
+      "Mathematics",
+      "English"
+    ]
+  },
+  {
+    "id": "student-010",
+    "studentId": "SR-2026-010",
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta@gmail.com",
+    "passwordHash": "$2b$10$vXRf.0cgN7xE1vNfxgGGVu7h35qYyA3.dc75tYaBa7mPAA4CHd97.",
+    "role": "student",
+    "userType": "Student",
+    "standard": "10th",
+    "language": "Gujarati",
+    "address": "Ahmedabad, Gujarat",
+    "subjects": [
+      "Mathematics",
+      "English",
+      "Science"
+    ]
+  },
+  {
+    "id": "student-011",
+    "studentId": "SR-2026-011",
+    "name": "Sneha Patil",
+    "email": "sneha.patil@gmail.com",
+    "passwordHash": "$2b$10$QMibKDgdjQPDnOFd/tDCeuxJgYcVSwqaSPCYt/bs4nWDeOv/KKTqW",
+    "role": "student",
+    "userType": "Student",
+    "standard": "6th",
+    "language": "Marathi",
+    "address": "Nagpur, Maharashtra",
+    "subjects": [
+      "English",
+      "Science"
+    ]
+  },
+  {
+    "id": "student-012",
+    "studentId": "SR-2026-012",
+    "name": "Vivek Nair",
+    "email": "vivek.nair@gmail.com",
+    "passwordHash": "$2b$10$H6Fpk.vpjwATy30Tjs.px.qXFmKAzCIHQ/DLI96fal4MTDhb7luSy",
+    "role": "student",
+    "userType": "Student",
+    "standard": "7th",
+    "language": "Malayalam",
+    "address": "Kochi, Kerala",
+    "subjects": [
+      "Mathematics",
+      "English"
+    ]
+  },
+  {
+    "id": "student-013",
+    "studentId": "SR-2026-013",
+    "name": "Kavya Reddy",
+    "email": "kavya.reddy@gmail.com",
+    "passwordHash": "$2b$10$TckiKM3Or0XAq0xeTbGHCumSLQP5owng/u8VlTSm/YT/gZjmomkFq",
+    "role": "student",
+    "userType": "Student",
+    "standard": "8th",
+    "language": "Telugu",
+    "address": "Hyderabad, Telangana",
+    "subjects": [
+      "Mathematics",
+      "English",
+      "Science"
+    ]
+  },
+  {
+    "id": "student-014",
+    "studentId": "SR-2026-014",
+    "name": "Arjun Verma",
+    "email": "arjun.verma@gmail.com",
+    "passwordHash": "$2b$10$FlGaVd4v6Ldcok8Fqa894eN.cQ9.9dYS2CbX/On0xmHQ72x5wnP06",
+    "role": "student",
+    "userType": "Student",
+    "standard": "9th",
+    "language": "Hindi",
+    "address": "Lucknow, Uttar Pradesh",
+    "subjects": [
+      "Mathematics",
+      "English"
+    ]
+  },
+  {
+    "id": "student-015",
+    "studentId": "SR-2026-015",
+    "name": "Meera Iyer",
+    "email": "meera.iyer@gmail.com",
+    "passwordHash": "$2b$10$e1aKd6JVaheYeitULbmYH.BGhHi.f7zzH9dm0Uqmrf2ptRY8XcGWW",
+    "role": "student",
+    "userType": "Student",
+    "standard": "10th",
+    "language": "Tamil",
+    "address": "Chennai, Tamil Nadu",
+    "subjects": [
+      "Mathematics",
+      "English",
+      "Science"
+    ]
   }
 ]
