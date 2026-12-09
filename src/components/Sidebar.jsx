@@ -1,5 +1,8 @@
-import { BookOpen, LayoutDashboard, UserRound, Users, X } from 'lucide-react'
+import { BookOpen, LayoutDashboard, LogOut, Moon, ShieldCheck, Sun, User, UserRound, Users, X } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
+import useAuth from '../hooks/useAuth'
+import useLogout from '../hooks/useLogout'
+import useTheme from '../hooks/useTheme'
 
 const navigationByRole = {
   admin: [
@@ -13,6 +16,9 @@ const navigationByRole = {
 
 export default function Sidebar({ role, open, onClose }) {
   const items = navigationByRole[role]
+  const { user } = useAuth()
+  const handleLogout = useLogout()
+  const { theme, toggleTheme } = useTheme()
 
   return (
     <>
@@ -45,6 +51,40 @@ export default function Sidebar({ role, open, onClose }) {
             <small>2026 – 2027</small>
           </span>
         </div>
+        <section className="sidebar__account" aria-label="Account">
+          <div className="sidebar__account-profile">
+            <span className="user-avatar sidebar__account-avatar" aria-hidden="true">
+              {role === 'admin' ? <ShieldCheck size={19} /> : <User size={19} />}
+            </span>
+            <span className="sidebar__account-identity">
+              <strong>{user?.name}</strong>
+              <small>{role === 'admin' ? 'Administrator' : 'Student'}</small>
+            </span>
+          </div>
+          <div className="sidebar__account-actions">
+            <button
+              className="button button--outline sidebar__control-button"
+              type="button"
+              onClick={toggleTheme}
+              aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+              aria-pressed={theme === 'dark'}
+            >
+              {theme === 'dark'
+                ? <Sun size={16} aria-hidden="true" />
+                : <Moon size={16} aria-hidden="true" />}
+              <span>{theme === 'dark' ? 'Light mode' : 'Dark mode'}</span>
+            </button>
+            <button
+              className="button button--quiet sidebar__logout-button"
+              type="button"
+              onClick={handleLogout}
+              aria-label="Logout"
+            >
+              <LogOut size={16} aria-hidden="true" />
+              <span>Logout</span>
+            </button>
+          </div>
+        </section>
       </aside>
       {open && (
         <button

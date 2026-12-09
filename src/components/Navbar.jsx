@@ -1,26 +1,13 @@
 import { GraduationCap, LogOut, Menu, Moon, ShieldCheck, Sun, User, X } from 'lucide-react'
-import { useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import useAuth from '../hooks/useAuth'
+import useLogout from '../hooks/useLogout'
+import useTheme from '../hooks/useTheme'
 
 export default function Navbar({ menuOpen, onMenuToggle }) {
-  const { user, logout } = useAuth()
-  const navigate = useNavigate()
-  const [theme, setTheme] = useState(() => (
-    document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'
-  ))
-
-  function handleLogout() {
-    logout()
-    navigate('/', { replace: true })
-  }
-
-  function toggleTheme() {
-    const nextTheme = theme === 'dark' ? 'light' : 'dark'
-    window.localStorage.setItem('sunrise-academy-theme', nextTheme)
-    document.documentElement.dataset.theme = nextTheme
-    setTheme(nextTheme)
-  }
+  const { user } = useAuth()
+  const handleLogout = useLogout()
+  const { theme, toggleTheme } = useTheme()
 
   return (
     <header className="topbar">

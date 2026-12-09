@@ -45,6 +45,10 @@
   display: block;
 }
 
+.brand__text {
+  min-width: 0;
+}
+
 .brand__text strong {
   overflow: hidden;
   font-size: 15px;
@@ -172,6 +176,65 @@
 
 .sidebar__mobile-heading {
   display: none;
+}
+
+.sidebar__account {
+  display: none;
+}
+
+.sidebar__account-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 16px 3px 12px;
+  border-top: 1px solid var(--border);
+}
+
+.sidebar__account-avatar {
+  flex: 0 0 36px;
+}
+
+.sidebar__account-identity {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.sidebar__account-identity strong {
+  overflow: hidden;
+  color: var(--text-strong);
+  font-size: 13px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar__account-identity small {
+  color: var(--light);
+  font-size: 12px;
+}
+
+.sidebar__account-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.sidebar__control-button,
+.sidebar__logout-button {
+  min-width: 0;
+  min-height: 38px;
+  gap: 6px;
+  padding: 0 8px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.sidebar__logout-button {
+  border-color: var(--border);
+  color: var(--muted);
+  background: var(--control-surface);
 }
 
 .sidebar__label,
