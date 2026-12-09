@@ -1,0 +1,77 @@
+[
+  {
+    "id": "admin-001",
+    "name": "Dr. Rahul Patil",
+    "email": "rahul.patil@gmail.com",
+    "passwordHash": "$2b$10$3cYG4x5HiKB/pafyfhJ1gednNHwMFvLcNlAOVdwVK9Ly.ttpQXu.C",
+    "role": "admin",
+    "userType": "Administrator",
+    "standard": null,
+    "language": "English",
+    "address": "Sunrise Academy Administration",
+    "subjects": []
+  },
+  {
+    "id": "student-001",
+    "studentId": "SR-2026-001",
+    "name": "Rohit Pawar",
+    "email": "rohit.pawar@gmail.com",
+    "passwordHash": "$2b$10$jLK9ZqrUTP7kNZnWgWJGr.8a37bqRCsBXEdjVEFNRmMlpFSgnLH6O",
+    "role": "student",
+    "userType": "Student",
+    "standard": "6th",
+    "language": "English",
+    "address": "Dhule, Maharashtra",
+    "subjects": [
+      "Science",
+      "English"
+    ]
+  },
+  {
+    "id": "student-002",
+    "studentId": "SR-2026-002",
+    "name": "Pawan Desle",
+    "email": "pawan.desle@gmail.com",
+    "passwordHash": "$2b$10$f4ed5JeDQmFLePmZTvQ10.6GqOnF4G/CkfzFp7QjN4slHJFc05p1G",
+    "role": "student",
+    "userType": "Student",
+    "standard": "7th",
+    "language": "Hindi",
+    "address": "Dhule, Maharashtra",
+    "subjects": [
+      "English"
+    ]
+  },
+  {
+    "id": "student-003",
+    "studentId": "SR-2026-003",
+    "name": "Lalit Mali",
+    "email": "lalit.mali@gmail.com",
+    "passwordHash": "$2b$10$fqo9LFYImemAvKzcVUlTVez19hxx5awrJahWPoS/SWEra2Ih0aM56",
+    "role": "student",
+    "userType": "Student",
+    "standard": "8th",
+    "language": "Marathi",
+    "address": "Dhule, Maharashtra",
+    "subjects": [
+      "Mathematics",
+      "English"
+    ]
+  },
+  {
+    "id": "student-004",
+    "studentId": "SR-2026-004",
+    "name": "Vishal Patil",
+    "email": "vishal.patil@gmail.com",
+    "passwordHash": "$2b$10$aoVmP6EGkL0wSjCzHjFKhukks9XFaJSHfCvuCBeQ7eEhzIUr5cyTS",
+    "role": "student",
+    "userType": "Student",
+    "standard": "9th",
+    "language": "Hindi",
+    "address": "Dhule, Maharashtra",
+    "subjects": [
+      "Mathematics",
+      "English"
+    ]
+  }
+]

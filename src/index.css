@@ -1,0 +1,150 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --page: #f8fafc;
+  --surface: #ffffff;
+  --subtle: #f1f5f9;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text: #0f172a;
+  --text-strong: #334155;
+  --muted: #475569;
+  --light: #64748b;
+  --placeholder: #94a3b8;
+  --surface-tint: #fbfdff;
+  --surface-hover: #fcfdff;
+  --topbar-surface: rgba(255, 255, 255, 0.96);
+  --table-head: #f8fafc;
+  --row-border: #edf1f5;
+  --control-surface: #ffffff;
+  --accent-border: #e0e7ff;
+  --accent-text: #4338ca;
+  --sky-text: #0369a1;
+  --sky-badge: #e0f2fe;
+  --emerald-text: #047857;
+  --danger-border: #fecaca;
+  --danger-text: #b91c1c;
+  --indigo: #4f46e5;
+  --indigo-hover: #4338ca;
+  --indigo-button: #4f46e5;
+  --indigo-button-hover: #4338ca;
+  --indigo-soft: #eef2ff;
+  --indigo-border: #c7d2fe;
+  --emerald: #059669;
+  --emerald-soft: #ecfdf5;
+  --amber: #d97706;
+  --amber-soft: #fffbeb;
+  --sky: #0284c7;
+  --sky-soft: #f0f9ff;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --selection-color: #312e81;
+  --selection-background: #e0e7ff;
+  --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.045);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b1220;
+  --surface: #111c2e;
+  --subtle: #1a2940;
+  --border: #2a3a52;
+  --border-strong: #3b4e68;
+  --text: #f1f5f9;
+  --text-strong: #dbe5f1;
+  --muted: #bdc9d8;
+  --light: #96a7bd;
+  --placeholder: #75869c;
+  --surface-tint: #142238;
+  --surface-hover: #17263d;
+  --topbar-surface: rgba(17, 28, 46, 0.96);
+  --table-head: #17263b;
+  --row-border: #26364d;
+  --control-surface: #111c2e;
+  --accent-border: #424a76;
+  --accent-text: #a5b4fc;
+  --sky-text: #7dd3fc;
+  --sky-badge: #12354a;
+  --emerald-text: #6ee7b7;
+  --danger-border: #7f303d;
+  --danger-text: #fca5a5;
+  --indigo: #a5b4fc;
+  --indigo-hover: #c7d2fe;
+  --indigo-button: #4f46e5;
+  --indigo-button-hover: #4338ca;
+  --indigo-soft: #252b4a;
+  --indigo-border: #464e7b;
+  --emerald: #34d399;
+  --emerald-soft: #12382f;
+  --amber: #fbbf24;
+  --amber-soft: #392d16;
+  --sky: #38bdf8;
+  --sky-soft: #102f43;
+  --danger: #f87171;
+  --danger-soft: #3b2028;
+  --selection-color: #e0e7ff;
+  --selection-background: #373b68;
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+}
+
+a {
+  color: inherit;
+}
+
+svg {
+  flex-shrink: 0;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(79, 70, 229, 0.36);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--selection-color);
+  background: var(--selection-background);
+}

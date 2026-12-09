@@ -1,0 +1,524 @@
+@media (max-width: 1024px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .student-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .student-card-grid .panel {
+    padding: 20px;
+  }
+
+  .enrollment-breakdown-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .enrollment-panel {
+    padding: 20px;
+  }
+
+  .search-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .search-toolbar__controls {
+    flex: 1 1 540px;
+  }
+
+  .search-count {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 78px;
+  }
+
+  .topbar {
+    height: 68px;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 0 16px;
+  }
+
+  .menu-toggle {
+    display: grid;
+  }
+
+  .brand {
+    flex: 1;
+  }
+
+  .brand__text strong {
+    max-width: 190px;
+  }
+
+  .topbar__actions {
+    gap: 5px;
+    margin-left: auto;
+  }
+
+  .topbar__identity {
+    min-width: 0;
+    max-width: 128px;
+  }
+
+  .topbar__identity strong {
+    max-width: 128px;
+  }
+
+  .logout-button {
+    width: 36px;
+    min-width: 36px;
+    padding: 0;
+    margin-left: 2px;
+  }
+
+  .logout-button span {
+    display: none;
+  }
+
+  .portal-body {
+    display: block;
+    min-height: calc(100vh - 68px);
+  }
+
+  .sidebar {
+    position: fixed;
+    z-index: 40;
+    top: 68px;
+    bottom: 0;
+    left: 0;
+    width: min(82vw, 300px);
+    height: calc(100dvh - 68px);
+    padding: 17px 15px 20px;
+    border-right: 1px solid var(--border);
+    box-shadow: 16px 0 35px rgba(15, 23, 42, 0.08);
+    transform: translateX(-105%);
+    transition: transform 210ms ease;
+  }
+
+  .sidebar--open {
+    transform: translateX(0);
+  }
+
+  .sidebar__mobile-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 23px;
+    padding-left: 11px;
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .sidebar-backdrop {
+    position: fixed;
+    z-index: 39;
+    inset: 68px 0 0;
+    border: 0;
+    background: rgba(15, 23, 42, 0.42);
+  }
+
+  .dashboard-content {
+    padding: 27px 22px 22px;
+  }
+
+  .dashboard-intro {
+    align-items: flex-start;
+  }
+
+  .welcome-banner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    padding: 23px;
+  }
+
+  .student-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .table-scroll {
+    overflow: visible;
+  }
+
+  .student-table,
+  .student-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .student-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .student-table tbody {
+    padding: 0 14px 14px;
+  }
+
+  .student-table tbody tr {
+    display: block;
+    margin-top: 10px;
+    padding: 4px 12px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    background: var(--surface);
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+  }
+
+  .student-table td,
+  .student-table td:first-child,
+  .student-table td:last-child {
+    display: grid;
+    grid-template-columns: minmax(88px, 0.38fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--row-border);
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .student-table td:last-child {
+    border-bottom: 0;
+  }
+
+  .student-table td::before {
+    content: attr(data-label);
+    color: var(--light);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .student-cell {
+    min-width: 0;
+  }
+
+  .student-cell strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  .subject-chip-list {
+    min-width: 0;
+  }
+
+  .search-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .search-field {
+    width: 100%;
+  }
+
+  .search-toolbar__controls {
+    width: 100%;
+    flex: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .search-field {
+    grid-column: 1 / -1;
+  }
+
+  .search-count {
+    margin-left: 0;
+  }
+
+  .panel-heading {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .pagination-controls {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .pagination-navigation {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .login-page {
+    align-items: start;
+    padding: 18px 12px;
+  }
+
+  .login-card {
+    padding: 29px 21px 22px;
+    border-radius: 14px;
+  }
+
+  .topbar {
+    gap: 7px;
+    padding: 0 10px;
+  }
+
+  .theme-toggle {
+    width: 32px;
+    height: 32px;
+  }
+
+  .menu-toggle {
+    width: 34px;
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand__mark {
+    width: 35px;
+    height: 35px;
+  }
+
+  .brand__text strong {
+    max-width: 132px;
+    font-size: 13px;
+  }
+
+  .brand__text small {
+    max-width: 132px;
+    overflow: hidden;
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .user-avatar {
+    width: 31px;
+    height: 31px;
+  }
+
+  .topbar__identity {
+    max-width: 90px;
+  }
+
+  .topbar__identity strong {
+    max-width: 90px;
+    font-size: 12px;
+  }
+
+  .topbar__identity small {
+    font-size: 12px;
+  }
+
+  .dashboard-content {
+    padding: 22px 14px 18px;
+  }
+
+  .dashboard-intro {
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 19px;
+  }
+
+  .dashboard-intro h1 {
+    font-size: 26px;
+    overflow-wrap: anywhere;
+  }
+
+  .summary-grid {
+    gap: 10px;
+    margin-bottom: 17px;
+  }
+
+  .summary-card {
+    min-height: 91px;
+    gap: 11px;
+    padding: 13px;
+  }
+
+  .summary-card__icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .summary-card__value {
+    font-size: 23px;
+  }
+
+  .panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 11px;
+    padding-top: 18px;
+    padding-bottom: 14px;
+  }
+
+  .welcome-banner {
+    min-height: 0;
+    padding: 21px 18px;
+  }
+
+  .welcome-banner h1 {
+    font-size: 26px;
+  }
+
+  .student-card-grid .panel {
+    padding: 16px;
+  }
+
+  .academic-metrics,
+  .enrolled-subject-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .details-modal {
+    padding: 17px;
+  }
+
+  .modal-detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .modal-detail-card--wide {
+    grid-column: auto;
+  }
+
+  .details-modal__title h2 {
+    font-size: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@page {
+  margin: 14mm;
+}
+
+@media print {
+  html,
+  body {
+    min-width: 0;
+    min-height: 0;
+    background: #fff !important;
+    color: #111827 !important;
+  }
+
+  .topbar,
+  .sidebar,
+  .sidebar-backdrop,
+  .print-profile-button {
+    display: none !important;
+  }
+
+  .portal-shell,
+  .portal-body,
+  .student-content {
+    width: auto !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+
+  .student-content {
+    --surface: #fff;
+    --subtle: #f3f4f6;
+    --border: #d1d5db;
+    --border-strong: #9ca3af;
+    --text: #111827;
+    --text-strong: #1f2937;
+    --muted: #374151;
+    --light: #4b5563;
+    --surface-tint: #fff;
+    --indigo: #4338ca;
+    --indigo-soft: #eef2ff;
+    --indigo-border: #c7d2fe;
+    --emerald: #047857;
+    --emerald-soft: #ecfdf5;
+    --emerald-text: #065f46;
+  }
+
+  .student-content .welcome-banner {
+    min-height: 0;
+    margin-bottom: 16px;
+    padding: 0 0 12px;
+    border: 0;
+    border-bottom: 2px solid #334155;
+    border-radius: 0;
+    color: #111827;
+    background: #fff !important;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .student-content .welcome-banner__eyebrow,
+  .student-content .welcome-banner > div > p:last-child {
+    color: #4b5563;
+  }
+
+  .student-content .welcome-banner h1 {
+    color: #111827;
+  }
+
+  .student-content .welcome-standard {
+    min-height: 30px;
+    border-color: #9ca3af;
+    color: #111827;
+    background: #fff;
+  }
+
+  .student-content .student-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 12px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .student-content .student-card-grid .panel {
+    padding: 14px;
+    border-color: #cbd5e1;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .student-content .section-title,
+  .student-content .information-row,
+  .student-content .enrolled-subject {
+    break-inside: avoid;
+  }
+
+  .student-content .dashboard-footer {
+    padding-top: 12px;
+    color: #4b5563;
+  }
+}
