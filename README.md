@@ -15,6 +15,8 @@ Run the production build with:
 npm run build
 ```
 
+The GitHub Actions workflow deploys to GitHub Pages after pushes to `main` once the repository's Pages source is set to GitHub Actions.
+
 ## Application routes
 
 - `/` — Sign in
